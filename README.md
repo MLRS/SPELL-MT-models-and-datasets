@@ -21,3 +21,10 @@ The following datasets are available:
 | type A Balanced | dev   | 10000         | 5000                        | 50%                       | 285871     | 6236              | 2.2112           |
 | type A Balanced | test  | 10000         | 5000                        | 50%                       | 282470     | 6246              | 2.1814           |
 
+
+
+## Acknowledgements
+
+The SPELL-MT project is funded by Xjenza Malta and the Malta Digital Innovation Authority through the ‘R&I Thematic Programmes: Digital Technologies Programme’. SPELL-MT (Grant No. DTP-2025-06) aims to develop and release open-source datasets and models to enable spell-checking tools for the Maltese language.
+
+Visit the [SPELL-MT website](https://nlpgroup.research.um.edu.mt/spell-mt/) for more information.
