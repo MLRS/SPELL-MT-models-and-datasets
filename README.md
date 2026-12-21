@@ -1,8 +1,7 @@
 # SPELL-MT models & datasets
 
 ## Models
-
-Soon to be uploaded!
+Contains a pipline.py file which calls our best performing [Hugging Face model](https://huggingface.co/MLRS/spell-mt-unified)(F_0.5 of 0.6756).
 
 ## Datasets
 The following datasets are available:
